@@ -3,34 +3,203 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>موقعي الشخصي</title>
+  <title>أبو سامر لي سفريات — لوحة مشروع اللعبة</title>
   <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --card-2: #1e293b;
+      --accent: #f59e0b;
+      --accent-2: #10b981;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * { box-sizing: border-box; }
+
     body {
-      font-family: Tahoma, Arial, sans-serif;
-      background-color: #121212;
-      color: #ffffff;
-      text-align: center;
-      padding: 50px 20px;
       margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 18px;
+      line-height: 1.65;
     }
+
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-size: 1.5rem;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
     .card {
-      max-width: 500px;
-      margin: auto;
-      background: #1e1e1e;
-      padding: 30px;
-      border-radius: 12px;
-      border: 1px solid #333;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
     }
-    h1 {
-      color: #4ea8de;
-      margin-top: 0;
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+
+    ul {
+      margin: 0;
+      padding-right: 18px;
+      color: var(--text);
+    }
+
+    li { margin-bottom: 6px; }
+
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.15);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin-bottom: 10px;
+    }
+
+    textarea, select {
+      width: 100%;
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      font-family: inherit;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background: var(--accent);
+      color: #111827;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button.secondary {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      margin-right: 8px;
+    }
+
+    #saved-status {
+      margin-top: 8px;
+      font-size: 0.88rem;
+      color: #6ee7b7;
     }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>أهلاً بكم في موقعي</h1>
-    <p>تم إنشاء هذه الصفحة ونشرها بنجاح عبر GitHub Pages.</p>
+  <div class="wrap">
+    <section class="hero">
+      <span class="badge">خطة التطوير • أندرويد (ITsMagic Engine + Prisma3D)</span>
+      <h1>أبو سامر لي سفريات — خريطة السودان والطرق</h1>
+      <p>صفحة متابعة المراحل والمركبات والأنظمة المخطط لها، مع دفتر ملاحظات محفوظ محلياً في متصفحك.</p>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>المركبات والترقيات</h2>
+        <ul>
+          <li>البداية بسيارة عادية ثم الشراء من المعرض بالمشاوير.</li>
+          <li>شاحنات ZS، ZY، دفار جامبو، إيسوزو، وبصات سفريات.</li>
+          <li>شاشة طبلون، استيراد أغاني من الهاتف، وهاتف للسائق.</li>
+          <li>جهاز ستارلينك للاتصال والخريطة في الطرق الصحراوية.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>الطرق والمحطات</h2>
+        <ul>
+          <li>الخرطوم — دنقلا — المثلث — حنّاق (رمال وصخور وسريع).</li>
+          <li>الخرطوم — مدني — ربك — كوستي — الدمازين (وعر وطيني).</li>
+          <li>الفاشر — نيالا (مسارات سريعة ووعرة).</li>
+          <li>محطات وقود، بوابات عبور، مطاعم، دكاكين، وستات شاي.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>دفتر ملاحظات التنفيذ اليومي</h2>
+      <label for="phase-select">المرحلة الحالية:</label>
+      <select id="phase-select">
+        <option value="1">1. تشغيل السيارة الأساسية وتجربة الحركة</option>
+        <option value="2">2. بناء أول طريق ومحطة وقود وركوبة ست شاي</option>
+        <option value="3">3. الطبلون، الهاتف، استيراد الأغاني، وستارلينك</option>
+        <option value="4">4. إضافة ZS وZY ودفار جامبو وإيسوزو والبصات</option>
+      </select>
+
+      <label for="notes-box">ملاحظاتك وتفاصيل كل خط أو مركبة:</label>
+      <textarea id="notes-box" rows="5" placeholder="اكتب هنا ملاحظاتك عن الطريق أو صوت المحرك أو تصميم السيارة..."></textarea>
+
+      <button onclick="saveNotes()">حفظ الملاحظات</button>
+      <button class="secondary" onclick="clearNotes()">مسح</button>
+      <div id="saved-status"></div>
+    </section>
   </div>
+
+  <script>
+    const notesBox = document.getElementById('notes-box');
+    const phaseSelect = document.getElementById('phase-select');
+    const statusEl = document.getElementById('saved-status');
+
+    function loadNotes() {
+      const savedText = localStorage.getItem('abu_samer_notes');
+      const savedPhase = localStorage.getItem('abu_samer_phase');
+      if (savedText !== null) notesBox.value = savedText;
+      if (savedPhase !== null) phaseSelect.value = savedPhase;
+    }
+
+    function saveNotes() {
+      localStorage.setItem('abu_samer_notes', notesBox.value);
+      localStorage.setItem('abu_samer_phase', phaseSelect.value);
+      statusEl.textContent = 'تم حفظ الملاحظات محلياً على هذا المتصفح.';
+    }
+
+    function clearNotes() {
+      notesBox.value = '';
+      localStorage.removeItem('abu_samer_notes');
+      statusEl.textContent = 'تم مسح الملاحظات.';
+    }
+
+    loadNotes();
+  </script>
 </body>
 </html>
